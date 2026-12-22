@@ -56,7 +56,7 @@ INFO_SAWERIA = "https://saweria.co/PakelMlbb"
 # =====================================================================================
 #  KONFIGURASI QRIS
 # =====================================================================================
-QRIS_IMAGE_URL = "https://pakelstore.github.io/PakelStore/qris.jpg"
+QRIS_IMAGE_URL = "https://pakelmlbbstore.github.io/PakelMlbbStore/qris.jpg"
 
 WIB = timezone(timedelta(hours=7))
 

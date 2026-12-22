@@ -4044,7 +4044,7 @@ def _notify_admin_error(kind, detail):
 F_CONFIG = os.path.join(DATA_DIR, "app_config.json")
 _CFG_DEFAULT = {
     'dana': '085188371150', 'gopay': '085188371150', 'atas_nama': 'PakelMlbb',
-    'qris_url': 'https://pakelstore.github.io/PakelStore/qris.jpg',
+    'qris_url': 'https://pakelmlbbstore.github.io/PakelMlbbStore/qris.jpg',
     'admin_wa': '6285188371150', 'admin_tg': 'PakelMlbbOfficial',
     'announcement': '', 'announcement_id': 0,
     'dana_down': False, 'gopay_down': False, 'qris_down': False, 'autopilot_restock': True,

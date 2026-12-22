@@ -2543,7 +2543,7 @@ function showInvoice(data) {
             <div class="modal-desc">
                 <b>💳 PEMBAYARAN</b><br><br>
                 ${(data.payment_method === 'QRIS') ?
-                    '<b>📱 SCAN QRIS:</b><br><img class="qris-img" src="https://pakelstore.github.io/PakelStore/qris.jpg" alt="QRIS"><br>Bisa pakai DANA, OVO, GoPay, ShopeePay, LinkAja, m-Banking.<br><br>' :
+                    '<b>📱 SCAN QRIS:</b><br><img class="qris-img" src="https://pakelmlbbstore.github.io/PakelMlbbStore/qris.jpg" alt="QRIS"><br>Bisa pakai DANA, OVO, GoPay, ShopeePay, LinkAja, m-Banking.<br><br>' :
                     '<b>💳 TRANSFER DANA/GoPay:</b><br><code>085188371150</code><button class="btn-copy" onclick="copyText(\'085188371150\', \'Nomor DANA\')">📋 Copy</button><br>A/N: PakelMlbb<br><br>'
                 }
                 <b>3) Kirim bukti ke bot:</b><br>
@@ -4218,7 +4218,7 @@ document.addEventListener('keydown', (e) => {
 /* ===== FORCE UPDATE NOTIFIER PAKELSTORE ===== */
 (function(){
     'use strict';
-    var VERSION_URL = 'https://pakelstore.github.io/PakelStore/version-store.json';
+    var VERSION_URL = 'https://pakelmlbbstore.github.io/PakelMlbbStore/version-store.json';
     var LS_KEY = 'pakelstore_version';
     
     function getInstalledVersion() {
@@ -7498,7 +7498,7 @@ console.log('[ADMIN v6.0] ✅ CMD + Buat Paket + Security + Tier Progress + Kupo
 /* ====================================================================
    PAKELSTORE v2 — CORE: splash, config, i18n, sync, offline, build, low-data, eye
    ==================================================================== */
-var CFG = { dana: '085188371150', gopay: '085188371150', atas_nama: 'PakelMlbb', qris_url: 'https://pakelstore.github.io/PakelStore/qris.jpg', admin_wa: '6285188371150', admin_tg: 'PakelMlbbOfficial' };
+var CFG = { dana: '085188371150', gopay: '085188371150', atas_nama: 'PakelMlbb', qris_url: 'https://pakelmlbbstore.github.io/PakelMlbbStore/qris.jpg', admin_wa: '6285188371150', admin_tg: 'PakelMlbbOfficial' };
 var PAYDOWN = { dana: false, gopay: false, qris: false };
 var LOWDATA = false;
 var SYNCST = { ver: '', fails: 0, busy: false, timer: null, tokenGrace: 0, lastUnread: 0, lastAdminUnread: 0, maint: false, loginAt: 0, ok: false };
